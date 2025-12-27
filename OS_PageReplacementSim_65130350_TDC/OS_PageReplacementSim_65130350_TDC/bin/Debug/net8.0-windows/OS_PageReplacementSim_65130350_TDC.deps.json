@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "OS_PageReplacementSim_65130350_TDC/1.0.0": {
+        "runtime": {
+          "OS_PageReplacementSim_65130350_TDC.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OS_PageReplacementSim_65130350_TDC/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
